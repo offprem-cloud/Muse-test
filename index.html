@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A multi-agent demo planner for AWS re:Invent 2026 in Las Vegas — pick your interests, generate a clash-free day plan, and replan when a session fills up.">
+<title>re:Invent Agent Planner — AWS re:Invent 2026</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#planner">Skip to planner</a>
+
+<header class="hero">
+  <div class="wrap">
+    <p class="eyebrow">AWS re:Invent 2026 · Las Vegas</p>
+    <h1>re:Invent Agent Planner</h1>
+    <p class="lede">Four agents plan your day: Scout finds sessions that match your interests, Planner orders them without clashes, Transit works out the travel between venues, and Replan swaps in an alternative when a session fills up.</p>
+    <div class="meta-row" aria-label="Event details">
+      <span class="pill"><strong>30 Nov – 4 Dec 2026</strong></span>
+      <span class="pill">Las Vegas, NV</span>
+      <span class="pill">Venues: The Venetian · Caesars Forum · Caesars Palace · Encore · MGM Grand · Wynn</span>
+      <span class="pill">AI / ML track at MGM Grand, Mon–Wed</span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="planner">
+  <section class="card" aria-labelledby="setup-heading">
+    <h2 id="setup-heading">1. Tell the agents what you care about</h2>
+
+    <fieldset>
+      <legend>Interests</legend>
+      <div class="chips" id="interest-chips">
+        <!-- Filled in by app.js -->
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Day</legend>
+      <div class="day-row" id="day-row" role="group" aria-label="Choose a day">
+        <!-- Filled in by app.js -->
+      </div>
+    </fieldset>
+
+    <div class="btn-row">
+      <button class="btn" id="generate" type="button">Generate my plan</button>
+      <button class="btn secondary" id="clear-plan" type="button">Clear plan</button>
+    </div>
+    <p class="status" id="plan-status" role="status"></p>
+  </section>
+
+  <section class="card" aria-labelledby="log-heading">
+    <h2 id="log-heading">2. How the agents planned it</h2>
+    <p class="section-intro">Every run is logged in order, so you can see what each agent did — and why.</p>
+    <ol class="log" id="run-log" aria-live="polite">
+      <li><span class="agent">Ready</span><strong>Pick your interests and a day, then choose “Generate my plan”.</strong></li>
+    </ol>
+  </section>
+
+  <section class="card" aria-labelledby="agenda-heading">
+    <h2 id="agenda-heading">3. Your agenda</h2>
+    <p class="section-intro">Times marked * are sample times for the demo. Keynote times are the published times. Travel times are estimates.</p>
+    <ol class="timeline" id="plan-list">
+      <li><p class="empty">No plan yet for this day.</p></li>
+    </ol>
+    <div class="btn-row">
+      <button class="btn secondary" id="copy-plan" type="button">Copy plan summary</button>
+      <button class="btn secondary" id="export-ics" type="button">Export as .ics</button>
+    </div>
+    <p class="status" id="copy-status" role="status"></p>
+    <p class="status" id="data-source" role="status"></p>
+  </section>
+
+  <section class="card" aria-labelledby="catalogue-heading">
+    <h2 id="catalogue-heading">Session catalogue</h2>
+    <p class="section-intro">Browse the sessions for the day you picked. Add any session to your plan — the Planner Agent will warn you if it clashes.</p>
+    <div class="toolbar">
+      <label>Search
+        <input type="search" id="search" placeholder="Search title, code or venue…" autocomplete="off">
+      </label>
+      <label>Track
+        <select id="filter-track"></select>
+      </label>
+      <label>Venue
+        <select id="filter-venue"></select>
+      </label>
+    </div>
+    <p class="status" id="catalogue-count" role="status"></p>
+    <ol class="timeline" id="catalogue-list"></ol>
+  </section>
+
+  <section class="card" aria-labelledby="keynotes-heading">
+    <h2 id="keynotes-heading">Keynotes — all at The Venetian, Hall D</h2>
+    <ul>
+      <li><strong>Developer Keynote</strong> — Mon 30 Nov, 19:30–20:45 — Marc Brooker and AWS engineering leaders</li>
+      <li><strong>CEO Keynote</strong> — Tue 1 Dec, 08:30–10:00 — Matt Garman</li>
+      <li><strong>Data &amp; AI Keynote</strong> — Wed 2 Dec, 08:30–10:00 — Dr Swami Sivasubramanian</li>
+      <li><strong>Partner Keynote</strong> — Wed 2 Dec, 15:00–16:00 — Dr Ruba Borno</li>
+      <li><strong>Technical Innovations Keynote</strong> — Thu 3 Dec, 08:30–10:00 — Matt Wood and others</li>
+    </ul>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong>Sample times — check the official AWS Events app / session catalogue for confirmed times.</strong> Keynote times above are the published times; all other session times in this planner are clearly labelled sample times for the demo. Travel times between venues are estimates.</p>
+    <p>Demo project for AWS re:Invent 2026. Not affiliated with or endorsed by Amazon Web Services. No data leaves your browser — your plan is saved only in this browser's local storage. See <a href="docs/ARCHITECTURE.md">docs/ARCHITECTURE.md</a> for how the four agents map to real AWS concepts.</p>
+  </div>
+</footer>
+
+<script src="app.js" defer></script>
+</body>
+</html>
