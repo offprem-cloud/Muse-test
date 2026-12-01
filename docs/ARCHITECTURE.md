@@ -47,6 +47,6 @@ Replan is where the system earns trust. Its rules in the demo — same track, sa
 
 ## What this demo deliberately does not do
 
-- No live data: session times (other than keynotes) are sample times, and travel times are estimates. See the disclaimer in `README.md`.
+- No live data: breakout times were corrected 1 Dec 2026 from the AWS Builder Center AI playbook (official catalogue read 12 Nov 2026); four sessions (IND383, AWS127, IND3348, IND392) remain sample times. Travel times are estimates. See the disclaimer in `README.md`.
 - No accounts, no tracking, no server: the plan never leaves the browser.
 - No model calls: the "agents" are deterministic functions, which is why the demo is reproducible and works offline. That determinism is a feature for a conference demo — and the thing you give up first when you move to real agents, which is why the guardrails section above matters.
