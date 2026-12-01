@@ -61,7 +61,7 @@ Keynote times in this app are the published times (see the Keynotes section in `
 ## Verified context used
 
 - re:Invent 2026: 30 Nov – 4 Dec 2026, Las Vegas. Venues: The Venetian, Caesars Forum, Caesars Palace, Encore, MGM Grand, Wynn. AI/ML track at MGM Grand Mon–Wed.
-- Keynotes, all at The Venetian Hall D: Developer (Mon 30 Nov 19:30–20:45, Marc Brooker), CEO (Tue 1 Dec 08:30–10:00, Matt Garman), Data & AI (Wed 2 Dec 08:30–10:00, Dr Swami Sivasubramanian), Partner (Wed 2 Dec 15:00–16:00, Dr Ruba Borno), Technical Innovations (Thu 3 Dec 08:30–10:00, Matt Wood and others).
+- Keynotes, all at The Venetian Hall D: Developer (Mon 30 Nov 19:30–20:45, Marc Brooker), CEO (Tue 1 Dec 08:30–10:45, Matt Garman, with Sam Altman), Data & AI (Wed 2 Dec 08:30–10:00, Dr Swami Sivasubramanian), Partner (Wed 2 Dec 15:00–16:00, Dr Ruba Borno), Technical Innovations (Thu 3 Dec 08:30–10:00, Matt Wood and others).
 - Session codes in the catalogue are real re:Invent 2026 codes (AIM439-R, AIM407-R, AIM337-R, AIM3324, AIM212, AIM303, AIM452, AIM436-R, AIM308-R, AIM220, AIM352, AIM3308, SEC398, COP402-R, NET321-R, STG301, ARC315-R, ARC312-R, IND3348, IND383, IND392, AWS127). Their times are the sample times noted above.
 
 ## Privacy
